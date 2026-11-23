@@ -1,0 +1,33 @@
+#EXTM3U url-tvg="https://elbeehq.github.io/elbee-player-demo/guide.xml.gz"
+#EXTINF:-1 tvg-id="news1.demo" tvg-name="News Channel 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news1.png" group-title="UK| News",News Channel 1
+https://elbeehq.github.io/elbee-player-demo/hls/news1/index.m3u8
+#EXTINF:-1 tvg-id="news2.demo" tvg-name="News Channel 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news2.png" group-title="UK| News",News Channel 2
+https://elbeehq.github.io/elbee-player-demo/hls/news2/index.m3u8
+#EXTINF:-1 tvg-id="ch0001.demo" tvg-name="Channel 0001" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0001.png" group-title="UK| News",Channel 0001
+https://elbeehq.github.io/elbee-player-demo/hls/ch0001/index.m3u8
+#EXTINF:-1 tvg-id="sports1.demo" tvg-name="Sports Channel 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports1.png" group-title="UK| Sports",Sports Channel 1
+https://elbeehq.github.io/elbee-player-demo/hls/sports1/index.m3u8
+#EXTINF:-1 tvg-id="sports2.demo" tvg-name="Sports Channel 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports2.png" group-title="UK| Sports",Sports Channel 2
+https://elbeehq.github.io/elbee-player-demo/hls/sports2/index.m3u8
+#EXTINF:-1 tvg-id="ch0002.demo" tvg-name="Channel 0002" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0002.png" group-title="UK| Sports",Channel 0002
+https://elbeehq.github.io/elbee-player-demo/hls/ch0002/index.m3u8
+#EXTINF:-1 tvg-id="ch0003.demo" tvg-name="Channel 0003" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0003.png" group-title="UK| Entertainment",Channel 0003
+https://elbeehq.github.io/elbee-player-demo/hls/ch0003/index.m3u8
+#EXTINF:-1 tvg-id="ch0004.demo" tvg-name="Channel 0004" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0004.png" group-title="UK| Entertainment",Channel 0004
+https://elbeehq.github.io/elbee-player-demo/hls/ch0004/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Radio Station 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio1.png" radio="true" group-title="Radio - Station Group 1",Radio Station 1
+https://elbeehq.github.io/elbee-player-demo/hls/radio1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Radio Station 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio2.png" radio="true" group-title="Radio - Station Group 1",Radio Station 2
+https://elbeehq.github.io/elbee-player-demo/hls/radio2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-1.jpg" group-title="Movies - Drama 1",Movie Title 1
+https://elbeehq.github.io/elbee-player-demo/hls/film-1.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-2.jpg" group-title="Movies - Drama 1",Movie Title 2
+https://elbeehq.github.io/elbee-player-demo/hls/film-2.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 3" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-3.jpg" group-title="Movies - Drama 1",Movie Title 3
+https://elbeehq.github.io/elbee-player-demo/hls/film-3.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 4" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-4.jpg" group-title="Movies - Comedy 1",Movie Title 4
+https://elbeehq.github.io/elbee-player-demo/hls/film-4.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 5" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-5.jpg" group-title="Movies - Comedy 1",Movie Title 5
+https://elbeehq.github.io/elbee-player-demo/hls/film-5.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Movie Title 6" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-6.jpg" group-title="Movies - Comedy 1",Movie Title 6
+https://elbeehq.github.io/elbee-player-demo/hls/film-6.mp4
