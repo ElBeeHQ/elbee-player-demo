@@ -1,33 +1,93 @@
 #EXTM3U url-tvg="https://elbeehq.github.io/elbee-player-demo/guide.xml.gz"
-#EXTINF:-1 tvg-id="news1.demo" tvg-name="News Channel 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news1.png" group-title="UK| News",News Channel 1
+#EXTINF:-1 tvg-id="news1.demo" tvg-name="Northlight News" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news1.png" group-title="UK| News",Northlight News
 https://elbeehq.github.io/elbee-player-demo/hls/news1/index.m3u8
-#EXTINF:-1 tvg-id="news2.demo" tvg-name="News Channel 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news2.png" group-title="UK| News",News Channel 2
+#EXTINF:-1 tvg-id="news1.demo" tvg-name="Northlight News FHD" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news1.png" group-title="UK| News",Northlight News FHD
+https://elbeehq.github.io/elbee-player-demo/hls/news1/index.m3u8
+#EXTINF:-1 tvg-id="news2.demo" tvg-name="Cobalt News 24" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-news2.png" group-title="UK| News",Cobalt News 24
 https://elbeehq.github.io/elbee-player-demo/hls/news2/index.m3u8
-#EXTINF:-1 tvg-id="ch0001.demo" tvg-name="Channel 0001" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0001.png" group-title="UK| News",Channel 0001
+#EXTINF:-1 tvg-id="ch0001.demo" tvg-name="Riverside Local" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0001.png" group-title="UK| News",Riverside Local
 https://elbeehq.github.io/elbee-player-demo/hls/ch0001/index.m3u8
-#EXTINF:-1 tvg-id="sports1.demo" tvg-name="Sports Channel 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports1.png" group-title="UK| Sports",Sports Channel 1
+#EXTINF:-1 tvg-id="sports1.demo" tvg-name="Harbour Sport" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports1.png" group-title="UK| Sports",Harbour Sport
 https://elbeehq.github.io/elbee-player-demo/hls/sports1/index.m3u8
-#EXTINF:-1 tvg-id="sports2.demo" tvg-name="Sports Channel 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports2.png" group-title="UK| Sports",Sports Channel 2
+#EXTINF:-1 tvg-id="sports1.demo" tvg-name="Harbour Sport [Backup]" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports1.png" group-title="UK| Sports",Harbour Sport [Backup]
+https://elbeehq.github.io/elbee-player-demo/hls/sports1/index.m3u8
+#EXTINF:-1 tvg-id="sports2.demo" tvg-name="Ridgeline Sport" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-sports2.png" group-title="UK| Sports",Ridgeline Sport
 https://elbeehq.github.io/elbee-player-demo/hls/sports2/index.m3u8
-#EXTINF:-1 tvg-id="ch0002.demo" tvg-name="Channel 0002" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0002.png" group-title="UK| Sports",Channel 0002
+#EXTINF:-1 tvg-id="ch0002.demo" tvg-name="Kestrel Sport" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0002.png" group-title="UK| Sports",Kestrel Sport
 https://elbeehq.github.io/elbee-player-demo/hls/ch0002/index.m3u8
-#EXTINF:-1 tvg-id="ch0003.demo" tvg-name="Channel 0003" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0003.png" group-title="UK| Entertainment",Channel 0003
+#EXTINF:-1 tvg-id="ch0003.demo" tvg-name="Orchard TV" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0003.png" group-title="UK| Entertainment",Orchard TV
 https://elbeehq.github.io/elbee-player-demo/hls/ch0003/index.m3u8
-#EXTINF:-1 tvg-id="ch0004.demo" tvg-name="Channel 0004" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0004.png" group-title="UK| Entertainment",Channel 0004
+#EXTINF:-1 tvg-id="ch0004.demo" tvg-name="Foxglove Drama" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-ch0004.png" group-title="UK| Entertainment",Foxglove Drama
 https://elbeehq.github.io/elbee-player-demo/hls/ch0004/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio Station 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio1.png" radio="true" group-title="Radio - Station Group 1",Radio Station 1
+#EXTINF:-1 tvg-id="lumiere.fr.demo" tvg-name="FR| Lumière Info" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-lumiere.png" group-title="FR| Actualités",FR| Lumière Info
+https://elbeehq.github.io/elbee-player-demo/hls/ch0005/index.m3u8
+#EXTINF:-1 tvg-id="riviere.fr.demo" tvg-name="FR| Rivière 24" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-riviere.png" group-title="FR| Actualités",FR| Rivière 24
+https://elbeehq.github.io/elbee-player-demo/hls/ch0001/index.m3u8
+#EXTINF:-1 tvg-id="cote.fr.demo" tvg-name="FR| Côte Sport HD" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-cote.png" group-title="FR| Sport",FR| Côte Sport HD
+https://elbeehq.github.io/elbee-player-demo/hls/ch0002/index.m3u8
+#EXTINF:-1 tvg-id="nordlicht.de.demo" tvg-name="DE| Nordlicht Aktuell" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-nordlicht.png" group-title="DE| Nachrichten",DE| Nordlicht Aktuell
+https://elbeehq.github.io/elbee-player-demo/hls/news1/index.m3u8
+#EXTINF:-1 tvg-id="bergblick.de.demo" tvg-name="DE| Bergblick Sport" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-bergblick.png" group-title="DE| Sport",DE| Bergblick Sport
+https://elbeehq.github.io/elbee-player-demo/hls/sports2/index.m3u8
+#EXTINF:-1 tvg-id="faro.es.demo" tvg-name="ES| Faro Deportes" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-faro.png" group-title="ES| Deportes",ES| Faro Deportes
+https://elbeehq.github.io/elbee-player-demo/hls/sports1/index.m3u8
+#EXTINF:-1 tvg-id="polder.nl.demo" tvg-name="NL| Polder Nieuws" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-polder.png" group-title="NL| Nieuws",NL| Polder Nieuws
+https://elbeehq.github.io/elbee-player-demo/hls/news2/index.m3u8
+#EXTINF:-1 tvg-id="lantern.demo" tvg-name="Little Lantern" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-lantern.png" group-title="Kids",Little Lantern
+https://elbeehq.github.io/elbee-player-demo/hls/ch0006/index.m3u8
+#EXTINF:-1 tvg-id="driftwood-tv.demo" tvg-name="Driftwood TV" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-driftwood-tv.png" group-title="Music",Driftwood TV
+https://elbeehq.github.io/elbee-player-demo/hls/ch0004/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Driftwood FM" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio1.png" radio="true" group-title="Radio",Driftwood FM
 https://elbeehq.github.io/elbee-player-demo/hls/radio1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio Station 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio2.png" radio="true" group-title="Radio - Station Group 1",Radio Station 2
+#EXTINF:-1 tvg-id="" tvg-name="Nightjar Radio" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/logo-radio2.png" radio="true" group-title="Radio",Nightjar Radio
 https://elbeehq.github.io/elbee-player-demo/hls/radio2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 1" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-1.jpg" group-title="Movies - Drama 1",Movie Title 1
+#EXTINF:-1 tvg-id="" tvg-name="The Night Ferry to Kell" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-1.jpg" group-title="UK| Drama",The Night Ferry to Kell
 https://elbeehq.github.io/elbee-player-demo/hls/film-1.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 2" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-2.jpg" group-title="Movies - Drama 1",Movie Title 2
+#EXTINF:-1 tvg-id="" tvg-name="Lanterns over Ostra" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-2.jpg" group-title="UK| Drama",Lanterns over Ostra
 https://elbeehq.github.io/elbee-player-demo/hls/film-2.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 3" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-3.jpg" group-title="Movies - Drama 1",Movie Title 3
+#EXTINF:-1 tvg-id="" tvg-name="Halden Vale" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-3.jpg" group-title="UK| Drama",Halden Vale
 https://elbeehq.github.io/elbee-player-demo/hls/film-3.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 4" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-4.jpg" group-title="Movies - Comedy 1",Movie Title 4
+#EXTINF:-1 tvg-id="" tvg-name="Mabel's Second Helpings" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-4.jpg" group-title="UK| Comedy",Mabel's Second Helpings
 https://elbeehq.github.io/elbee-player-demo/hls/film-4.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 5" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-5.jpg" group-title="Movies - Comedy 1",Movie Title 5
+#EXTINF:-1 tvg-id="" tvg-name="The Spare Key Club" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-5.jpg" group-title="UK| Comedy",The Spare Key Club
 https://elbeehq.github.io/elbee-player-demo/hls/film-5.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Movie Title 6" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-6.jpg" group-title="Movies - Comedy 1",Movie Title 6
+#EXTINF:-1 tvg-id="" tvg-name="Holiday at Pellow Bay" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-6.jpg" group-title="UK| Comedy",Holiday at Pellow Bay
 https://elbeehq.github.io/elbee-player-demo/hls/film-6.mp4
+#EXTINF:-1 tvg-id="" tvg-name="FR| La Maison du Phare" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-7.jpg" group-title="FR| Cinéma",FR| La Maison du Phare
+https://elbeehq.github.io/elbee-player-demo/hls/film-7.mp4
+#EXTINF:-1 tvg-id="" tvg-name="DE| Der lange Winter" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-8.jpg" group-title="DE| Kino",DE| Der lange Winter
+https://elbeehq.github.io/elbee-player-demo/hls/film-8.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S01 E01 - Homecoming" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S01 E01 - Homecoming
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s01e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S01 E02 - Low Tide" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S01 E02 - Low Tide
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s01e02.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S01 E03 - The Ferryman's Daughter" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S01 E03 - The Ferryman's Daughter
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s01e03.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S02 E01 - New Neighbours" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S02 E01 - New Neighbours
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s02e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S02 E02 - Storm Warning" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S02 E02 - Storm Warning
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s02e02.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Saltmarsh Lane S02 E03 - What the Tide Left" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-saltmarsh-lane.jpg" group-title="UK| Drama",Saltmarsh Lane S02 E03 - What the Tide Left
+https://elbeehq.github.io/elbee-player-demo/hls/series/saltmarsh-lane/s02e03.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tidelines of the North S01 E01 - Islands of Light" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-tidelines-of-the-north.jpg" group-title="UK| Documentary",Tidelines of the North S01 E01 - Islands of Light
+https://elbeehq.github.io/elbee-player-demo/hls/series/tidelines-of-the-north/s01e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tidelines of the North S01 E02 - The Long Night" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-tidelines-of-the-north.jpg" group-title="UK| Documentary",Tidelines of the North S01 E02 - The Long Night
+https://elbeehq.github.io/elbee-player-demo/hls/series/tidelines-of-the-north/s01e02.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tidelines of the North S01 E03 - Birds of the Cliffs" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-tidelines-of-the-north.jpg" group-title="UK| Documentary",Tidelines of the North S01 E03 - Birds of the Cliffs
+https://elbeehq.github.io/elbee-player-demo/hls/series/tidelines-of-the-north/s01e03.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tidelines of the North S01 E04 - Return of the Sun" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-tidelines-of-the-north.jpg" group-title="UK| Documentary",Tidelines of the North S01 E04 - Return of the Sun
+https://elbeehq.github.io/elbee-player-demo/hls/series/tidelines-of-the-north/s01e04.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Lodgers of Kettle Street S01 E01 - Moving Day" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-lodgers-of-kettle-street.jpg" group-title="UK| Comedy",The Lodgers of Kettle Street S01 E01 - Moving Day
+https://elbeehq.github.io/elbee-player-demo/hls/series/lodgers-of-kettle-street/s01e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Lodgers of Kettle Street S01 E02 - The Thermostat" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-lodgers-of-kettle-street.jpg" group-title="UK| Comedy",The Lodgers of Kettle Street S01 E02 - The Thermostat
+https://elbeehq.github.io/elbee-player-demo/hls/series/lodgers-of-kettle-street/s01e02.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Lodgers of Kettle Street S01 E03 - Bin Night" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-lodgers-of-kettle-street.jpg" group-title="UK| Comedy",The Lodgers of Kettle Street S01 E03 - Bin Night
+https://elbeehq.github.io/elbee-player-demo/hls/series/lodgers-of-kettle-street/s01e03.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Lodgers of Kettle Street S02 E01 - The Party Wall" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-lodgers-of-kettle-street.jpg" group-title="UK| Comedy",The Lodgers of Kettle Street S02 E01 - The Party Wall
+https://elbeehq.github.io/elbee-player-demo/hls/series/lodgers-of-kettle-street/s02e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Lodgers of Kettle Street S02 E02 - A Very Long Lunch" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-lodgers-of-kettle-street.jpg" group-title="UK| Comedy",The Lodgers of Kettle Street S02 E02 - A Very Long Lunch
+https://elbeehq.github.io/elbee-player-demo/hls/series/lodgers-of-kettle-street/s02e02.mp4
+#EXTINF:-1 tvg-id="" tvg-name="FR| Les Voisins du Quai S01 E01 - Le Déménagement" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-voisins-du-quai.jpg" group-title="FR| Séries",FR| Les Voisins du Quai S01 E01 - Le Déménagement
+https://elbeehq.github.io/elbee-player-demo/hls/series/voisins-du-quai/s01e01.mp4
+#EXTINF:-1 tvg-id="" tvg-name="FR| Les Voisins du Quai S01 E02 - La Fête des voisins" tvg-logo="https://elbeehq.github.io/elbee-player-demo/img/poster-voisins-du-quai.jpg" group-title="FR| Séries",FR| Les Voisins du Quai S01 E02 - La Fête des voisins
+https://elbeehq.github.io/elbee-player-demo/hls/series/voisins-du-quai/s01e02.mp4
